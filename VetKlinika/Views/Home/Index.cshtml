@@ -1,56 +1,110 @@
-﻿@{
+@{
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center py-5">
-    <h1 class="display-4 fw-bold text-primary">VetKlinika Management System</h1>
-    <p class="lead text-muted">Professional care and management for your beloved pets, clients, and appointments.</p>
-    
-    <hr class="my-4 w-50 mx-auto">
+<div class="clinic-home">
+    <section class="clinic-hero" aria-labelledby="clinic-title">
+        <h1 id="clinic-title">We are VetKlinika.</h1>
+        <p class="clinic-tagline">Caring Vets, Healthy Pets</p>
 
-    <div class="row mt-5">
-        <div class="col-md-4 mb-4">
-            <div class="card shadow-sm h-100">
-                <div class="card-body d-flex flex-column justify-content-between">
-                    <div>
-                        <h3 class="card-title text-secondary">Clients & Patients</h3>
-                        <p class="card-text">Manage client contact details and track pet profiles, species, and ages easily.</p>
-                    </div>
-                    <div class="mt-3">
-                        <a class="btn btn-outline-primary btn-sm me-2" asp-controller="Clients" asp-action="Index">Manage Clients</a>
-                        <a class="btn btn-outline-secondary btn-sm" asp-controller="Patients" asp-action="Index">Manage Patients</a>
-                    </div>
+        <div class="clinic-hero-content">
+            <div class="clinic-portrait clinic-kitten" aria-hidden="true">
+                <img src="~/images/clinic-pets.png" asp-append-version="true" alt="" />
+                <span>♡</span><span>♡</span>
+            </div>
+
+            <div class="clinic-intro">
+                <p>Professional care and management for your beloved pets, clients, and appointments.</p>
+                <a class="clinic-pill" asp-controller="Services" asp-action="Index">Services <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="clinic-hero-dog">
+                <div class="clinic-portrait clinic-collie" aria-hidden="true">
+                    <img src="~/images/clinic-pets.png" asp-append-version="true" alt="" />
+                    <span>♡</span><span>♡</span>
                 </div>
+                <p>Manage your patients’ care, from routine check-ups to treatments.</p>
+            </div>
+
+            <div class="clinic-hero-cat">
+                <div class="clinic-portrait clinic-gray-cat" aria-hidden="true">
+                    <img src="~/images/clinic-pets.png" asp-append-version="true" alt="" />
+                    <span>♡</span>
+                </div>
+                <a class="clinic-pill" asp-controller="Appointments" asp-action="Index">Appointments <span aria-hidden="true">↗</span></a>
             </div>
         </div>
+    </section>
 
-        <div class="col-md-4 mb-4">
-            <div class="card shadow-sm h-100">
-                <div class="card-body d-flex flex-column justify-content-between">
-                    <div>
-                        <h3 class="card-title text-secondary">Vets & Services</h3>
-                        <p class="card-text">Keep track of your specialized veterinary staff and available clinic services/pricing.</p>
-                    </div>
-                    <div class="mt-3">
-                        <a class="btn btn-outline-primary btn-sm me-2" asp-controller="Vets" asp-action="Index">View Vets</a>
-                        <a class="btn btn-outline-secondary btn-sm" asp-controller="Services" asp-action="Index">View Services</a>
+    <section class="clinic-workspace" aria-labelledby="workspace-title">
+        <h2 id="workspace-title">Manage care across your clinic</h2>
+
+        <div class="clinic-tools">
+            <article class="clinic-tool">
+                <div class="clinic-tool-image clinic-tool-patients" aria-hidden="true">
+                    <svg class="clinic-tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 13V4l5 4h6l5-4v9a8 7 0 0 1-16 0Z" />
+                        <path d="M8.5 12h.01m7 0h.01M11 15l1 1 1-1M2 14l4 1m-4 3 4-1m16-3-4 1m4 3-4-1" />
+                    </svg>
+                    <span>♡</span>
+                </div>
+                <div class="clinic-tool-body">
+                    <h3>Clients &amp; Patients</h3>
+                    <p>Manage client contact details and track pet profiles, species, and ages.</p>
+                    <div class="clinic-tool-links">
+                        <a class="btn btn-outline-primary" asp-controller="Clients" asp-action="Index">Manage Clients</a>
+                        <a class="btn btn-outline-primary" asp-controller="Patients" asp-action="Index">Manage Patients</a>
                     </div>
                 </div>
-            </div>
-        </div>
+            </article>
 
-        <div class="col-md-4 mb-4">
-            <div class="card shadow-sm h-100">
-                <div class="card-body d-flex flex-column justify-content-between">
-                    <div>
-                        <h3 class="card-title text-secondary">Appointments</h3>
-                        <p class="card-text">Schedule, manage, and monitor upcoming patient examinations and treatments.</p>
-                    </div>
-                    <div class="mt-3">
-                        <a class="btn btn-primary btn-sm" asp-controller="Appointments" asp-action="Index">Go to Appointments</a>
+            <article class="clinic-tool">
+                <div class="clinic-tool-image clinic-tool-vets" aria-hidden="true">
+                    <svg class="clinic-tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 3H3v5a5 5 0 0 0 10 0V3h-2M5 2v2m6-2v2M8 13v2a5 5 0 0 0 10 0v-3" />
+                        <circle cx="18" cy="9" r="3" />
+                    </svg>
+                </div>
+                <div class="clinic-tool-body">
+                    <h3>Vets &amp; Services</h3>
+                    <p>Keep track of veterinary staff, available clinic services, and pricing.</p>
+                    <div class="clinic-tool-links">
+                        <a class="btn btn-outline-primary" asp-controller="Vets" asp-action="Index">View Vets</a>
+                        <a class="btn btn-outline-primary" asp-controller="Services" asp-action="Index">View Services</a>
                     </div>
                 </div>
-            </div>
+            </article>
+
+            <article class="clinic-tool">
+                <div class="clinic-tool-image" aria-hidden="true">
+                    <svg class="clinic-tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                    </svg>
+                    <span>♡</span>
+                </div>
+                <div class="clinic-tool-body">
+                    <h3>Appointments</h3>
+                    <p>Schedule, manage, and monitor upcoming patient examinations and treatments.</p>
+                    <div class="clinic-tool-links">
+                        <a class="btn btn-outline-primary" asp-controller="Appointments" asp-action="Index">Go to Appointments</a>
+                    </div>
+                </div>
+            </article>
         </div>
-    </div>
+    </section>
+
+    <section class="clinic-care" aria-labelledby="clinic-care-title">
+        <h2 id="clinic-care-title">From routine check-ups to ongoing care</h2>
+        <div class="clinic-care-panel">
+            <div class="clinic-care-copy">
+                <p>Find your veterinary team and see the services available for your patients.</p>
+                <div class="clinic-care-links">
+                    <a class="clinic-pill" asp-controller="Vets" asp-action="Index">View Vets <span aria-hidden="true">↗</span></a>
+                    <a class="clinic-pill" asp-controller="Services" asp-action="Index">View Services <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <img src="~/images/clinic-exam.jpg" asp-append-version="true" loading="lazy" alt="A veterinarian examining a terrier’s paw" />
+        </div>
+    </section>
 </div>

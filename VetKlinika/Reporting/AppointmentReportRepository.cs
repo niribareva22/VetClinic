@@ -12,7 +12,7 @@ public interface IAppointmentReportRepository
     Task<List<ServiceBookings>> GetServiceBookingsAsync(DateTime from, DateTime until, CancellationToken cancellationToken);
 }
 
-public class hAppointmentReportRepository(ApplicationDbContext context) : IAppointmentReportRepository
+public class AppointmentReportRepository(ApplicationDbContext context) : IAppointmentReportRepository
 {
     public Task<List<MonthlyBookings>> GetMonthlyBookingsAsync(
         DateTime from, DateTime until, CancellationToken cancellationToken) =>

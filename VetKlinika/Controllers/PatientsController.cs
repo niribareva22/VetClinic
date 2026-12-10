@@ -70,7 +70,10 @@ public class PatientsController : Controller
     {
         if (id == null) return NotFound();
         var patient = await _context.VisiblePatients(User).Include(p => p.Client).FirstOrDefaultAsync(p => p.Id == id);
-        return patient == null ? NotFound() : View(patient);
+        if (patient == null) return NotFound();
+
+        ViewData["HasPatientPhoto"] = FindPhoto(patient.PhotoPath) != null;
+        return View(patient);
     }
 
     public async Task<IActionResult> Photo(int id)
@@ -79,18 +82,26 @@ public class PatientsController : Controller
             .Where(patient => patient.Id == id)
             .Select(patient => patient.PhotoPath)
             .FirstOrDefaultAsync();
-        if (string.IsNullOrEmpty(photoPath)) return NotFound();
+        var photo = FindPhoto(photoPath);
+        return photo is { } file ? PhysicalFile(file.Path, file.ContentType) : NotFound();
+    }
 
-        var fileName = Path.GetFileName(photoPath);
+    private (string Path, string ContentType)? FindPhoto(string? photoPath)
+    {
+        if (string.IsNullOrWhiteSpace(photoPath)) return null;
+
+        var fileName = Path.GetFileName(photoPath.Replace('\\', '/'));
         if (!new FileExtensionContentTypeProvider().TryGetContentType(fileName, out var contentType) ||
             contentType is not ("image/jpeg" or "image/png" or "image/gif" or "image/webp"))
-            return NotFound();
+            return null;
 
-        var root = photoPath.StartsWith("/uploads/", StringComparison.Ordinal)
-            ? _webHostEnvironment.WebRootPath
-            : _webHostEnvironment.ContentRootPath;
-        var filePath = Path.Combine(root, "uploads", fileName);
-        return System.IO.File.Exists(filePath) ? PhysicalFile(filePath, contentType) : NotFound();
+        var privatePath = Path.Combine(_webHostEnvironment.ContentRootPath, "uploads", fileName);
+        var legacyPath = Path.Combine(_webHostEnvironment.WebRootPath, "uploads", fileName);
+        var paths = photoPath.StartsWith("/uploads/", StringComparison.Ordinal)
+            ? new[] { legacyPath, privatePath }
+            : new[] { privatePath, legacyPath };
+        var filePath = Array.Find(paths, System.IO.File.Exists);
+        return filePath == null ? null : (filePath, contentType);
     }
 
     [Authorize(Roles = "Admin,Vet")]

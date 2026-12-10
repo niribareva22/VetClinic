@@ -25,38 +25,40 @@
         <a asp-action="Create" class="btn btn-primary">Create New Patient</a>
     </p>
 }
-<table class="table table-striped">
-    <thead>
-    <tr>
-        <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "name_desc" ? "" : "name_desc")">Name</a></th>
-        <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "species" ? "species_desc" : "species")">Species</a></th>
-        <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "age" ? "age_desc" : "age")">Age</a></th>
-        <th>Owner</th>
-        <th>Actions</th>
-    </tr>
-    </thead>
-    <tbody>
-    @foreach (var item in Model) {
+<div class="table-responsive">
+    <table class="table table-striped">
+        <thead>
         <tr>
-            <td>@Html.DisplayFor(modelItem => item.Name)</td>
-            <td>@Html.DisplayFor(modelItem => item.Species)</td>
-            <td>@Html.DisplayFor(modelItem => item.Age)</td>
-            <td>@item.Client?.FirstName @item.Client?.LastName</td>
-            <td>
-                @if (User.IsInRole("Admin") || User.IsInRole("Vet"))
-                {
-                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
-                }
-                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
-                @if (User.IsInRole("Admin"))
-                {
-                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
-                }
-            </td>
+            <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "name_desc" ? "" : "name_desc")">Name</a></th>
+            <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "species" ? "species_desc" : "species")">Species</a></th>
+            <th><a asp-action="Index" asp-route-searchString="@ViewData["SearchString"]" asp-route-speciesFilter="@ViewData["SpeciesFilter"]" asp-route-sortOrder="@(ViewData["SortOrder"]?.ToString() == "age" ? "age_desc" : "age")">Age</a></th>
+            <th>Owner</th>
+            <th>Actions</th>
         </tr>
-    }
-    </tbody>
-</table>
+        </thead>
+        <tbody>
+        @foreach (var item in Model) {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                <td>@Html.DisplayFor(modelItem => item.Species)</td>
+                <td>@Html.DisplayFor(modelItem => item.Age)</td>
+                <td>@item.Client?.FirstName @item.Client?.LastName</td>
+                <td>
+                    @if (User.IsInRole("Admin") || User.IsInRole("Vet"))
+                    {
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                    }
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
 
 @if ((int)ViewData["TotalPages"]! > 1)
 {

@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetKlinika", "VetKlinika\VetKlinika.csproj", "{172118CB-7EAC-4C39-BB56-9E8C7825C467}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetKlinika.Tests", "VetKlinika\Tests\VetKlinika.Tests.csproj", "{97018DCF-29A8-4E83-9050-B5F1BEB4F992}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{172118CB-7EAC-4C39-BB56-9E8C7825C467}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{172118CB-7EAC-4C39-BB56-9E8C7825C467}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{172118CB-7EAC-4C39-BB56-9E8C7825C467}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97018DCF-29A8-4E83-9050-B5F1BEB4F992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97018DCF-29A8-4E83-9050-B5F1BEB4F992}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97018DCF-29A8-4E83-9050-B5F1BEB4F992}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97018DCF-29A8-4E83-9050-B5F1BEB4F992}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

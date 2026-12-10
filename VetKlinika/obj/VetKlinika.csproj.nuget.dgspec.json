@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/druncho/RiderProjects/VetKlinika/VetKlinika/VetKlinika.csproj": {}
+    "/Users/druncho/RiderProjects/VetClinic/VetKlinika/VetKlinika.csproj": {}
   },
   "projects": {
-    "/Users/druncho/RiderProjects/VetKlinika/VetKlinika/VetKlinika.csproj": {
+    "/Users/druncho/RiderProjects/VetClinic/VetKlinika/VetKlinika.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/druncho/RiderProjects/VetKlinika/VetKlinika/VetKlinika.csproj",
+        "projectUniqueName": "/Users/druncho/RiderProjects/VetClinic/VetKlinika/VetKlinika.csproj",
         "projectName": "VetKlinika",
-        "projectPath": "/Users/druncho/RiderProjects/VetKlinika/VetKlinika/VetKlinika.csproj",
+        "projectPath": "/Users/druncho/RiderProjects/VetClinic/VetKlinika/VetKlinika.csproj",
         "packagesPath": "/Users/druncho/.nuget/packages/",
-        "outputPath": "/Users/druncho/RiderProjects/VetKlinika/VetKlinika/obj/",
+        "outputPath": "/Users/druncho/RiderProjects/VetClinic/VetKlinika/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/druncho/.nuget/NuGet/NuGet.Config"
@@ -38,6 +38,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.1, )"
+            },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
               "version": "[8.0.11, )"

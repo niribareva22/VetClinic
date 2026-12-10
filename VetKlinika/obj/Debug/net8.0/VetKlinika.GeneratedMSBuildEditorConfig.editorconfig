@@ -9,171 +9,179 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = VetKlinika
 build_property.RootNamespace = VetKlinika
-build_property.ProjectDir = /Users/druncho/RiderProjects/VetKlinika/VetKlinika/
+build_property.ProjectDir = /Users/druncho/RiderProjects/VetClinic/VetKlinika/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = /Users/druncho/RiderProjects/VetKlinika/VetKlinika
+build_property.MSBuildProjectDirectory = /Users/druncho/RiderProjects/VetClinic/VetKlinika
 build_property._RazorSourceGeneratorDebug = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/Account/AccessDenied.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/Account/AccessDenied.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9BY2Nlc3NEZW5pZWQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/Account/Login.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/Account/Register.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9SZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/Account/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvQWNjb3VudC9fVmlld0ltcG9ydHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/_ViewImports.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Areas/Identity/Pages/_ViewStart.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Areas/Identity/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Appointments/Create.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Appointments/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnRzL0NyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Appointments/Delete.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Appointments/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnRzL0RlbGV0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Appointments/Details.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Appointments/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnRzL0RldGFpbHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Appointments/Edit.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Appointments/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnRzL0VkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Appointments/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Appointments/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnRzL0luZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Clients/Create.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Clients/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpZW50cy9DcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Clients/Delete.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Clients/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpZW50cy9EZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Clients/Details.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Clients/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpZW50cy9EZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Clients/Edit.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Clients/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpZW50cy9FZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Clients/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Clients/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpZW50cy9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Home/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Home/Privacy.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Home/PageNotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9QYWdlTm90Rm91bmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Patients/Create.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Patients/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGF0aWVudHMvQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Patients/Delete.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Patients/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGF0aWVudHMvRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Patients/Details.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Patients/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGF0aWVudHMvRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Patients/Edit.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Patients/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGF0aWVudHMvRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Patients/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Patients/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGF0aWVudHMvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Services/Create.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Reports/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVwb3J0cy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Services/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VydmljZXMvQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Services/Delete.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Services/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VydmljZXMvRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Services/Details.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Services/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VydmljZXMvRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Services/Edit.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Services/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VydmljZXMvRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Services/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Services/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VydmljZXMvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Shared/Error.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Shared/_LoginPartial.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Shared/_ValidationScriptsPartial.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Vets/Create.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Vets/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmV0cy9DcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Vets/Delete.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Vets/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmV0cy9EZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Vets/Details.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Vets/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmV0cy9EZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Vets/Edit.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Vets/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmV0cy9FZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Vets/Index.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Vets/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmV0cy9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/_ViewImports.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/_ViewStart.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/druncho/RiderProjects/VetKlinika/VetKlinika/Views/Shared/_Layout.cshtml]
+[/Users/druncho/RiderProjects/VetClinic/VetKlinika/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-1g8u3e8fsj

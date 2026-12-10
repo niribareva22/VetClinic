@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VetKlinika")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4571fd8bea421a822a77f168675b5f62448e3299")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("VetKlinika")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VetKlinika")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
